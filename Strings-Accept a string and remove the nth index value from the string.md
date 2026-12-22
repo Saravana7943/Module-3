@@ -31,9 +31,10 @@ s = input("Enter a string: ")
 print("String after removing character:", remove(s))
 ```
 ## Output
+```
 Enter a string: Python
 Enter the index to remove: 2
 String after removing character: Pyhon
-
+```
 ## Result
 Thus, the Python program to remove the character at the specified index from a string using a user-defined function and for loop was executed successfully.
